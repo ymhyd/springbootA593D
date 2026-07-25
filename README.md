@@ -1,5 +1,3 @@
-# springbootA593D
-springbootA593D餐饮管理系统
 ## 源码问题查看主页咨询
 
 ### 一、关键词
